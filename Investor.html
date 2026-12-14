@@ -11,41 +11,269 @@
         body { background-color: #fcfcfc; color: #1a1a1a; line-height: 1.6; }
 
         header {
-    display: flex; justify-content: space-between; align-items: center;
-    padding: 15px 8%; position: fixed; width: 100%; top: 0;
-    background-color: rgba(252, 252, 252, 0.95); backdrop-filter: blur(5px);
-    z-index: 1000; border-bottom: 1px solid #eee;
-}
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 15px 8%; position: fixed; width: 100%; top: 0;
+            background-color: rgba(252, 252, 252, 0.95); backdrop-filter: blur(5px);
+            z-index: 1000; border-bottom: 1px solid #eee;
+        }
 
         .logo-container { display: flex; align-items: center; gap: 15px; text-decoration: none; }
         .logo-img { height: 50px; width: auto; object-fit: contain; }
         .logo-text { font-size: 1.1rem; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: #1a1a1a; }
-.logo-text span { font-weight: 300; color: #777; }
-nav a { margin-left: 25px; text-decoration: none; color: #444; font-size: 0.85rem; letter-spacing: 1px; }
-nav a:hover { color: #000; }
-
+        .logo-text span { font-weight: 300; color: #777; }
         nav a { margin-left: 25px; text-decoration: none; color: #444; font-size: 0.85rem; letter-spacing: 1px; transition: color 0.3s; }
         nav a:hover { color: #000; }
 
-        .content-section { padding: 140px 8% 80px; }
-        .investor-container { max-width: 900px; margin: 0 auto; }
-        
-        .investor-container h1 { font-size: 2.2rem; font-weight: 300; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 25px; }
-        .investor-container p { font-size: 1.05rem; font-weight: 300; color: #444; margin-bottom: 30px; line-height: 1.8; }
-        
-        .investor-bullets { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; margin: 40px 0 50px; }
-        .bullet-item { border-left: 2px solid #fff; padding-left: 20px; }
+        .video-banner-wrap {
+            margin-top: 80px;
+            background: #14181c;
+            border-bottom: 1px solid #222;
+        }
+
+        .video-banner {
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: 28px 8%;
+        }
+
+        .video-frame {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            max-height: 460px;
+            border-radius: 6px;
+            overflow: hidden;
+            background: #0e1114;
+            box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35);
+        }
+
+        .video-frame video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .content-section { padding: 75px 8% 80px; }
+        .investor-container { max-width: 980px; margin: 0 auto; }
+
+        .investor-container h1 { font-size: 2.2rem; font-weight: 300; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 25px; color: #1a1a1a; }
+        .investor-container p { font-size: 1.05rem; font-weight: 300; color: #444; margin-bottom: 26px; line-height: 1.85; }
+
+        .investor-bullets { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; margin: 40px 0 55px; }
+        .bullet-item { border-left: 2px solid #1a1a1a; padding-left: 20px; }
         .bullet-item h4 { font-weight: 500; font-size: 1.1rem; margin-bottom: 8px; color: #1a1a1a; }
-        .bullet-item p { font-size: 0.9rem; color: #555; margin-bottom: 0; }
+        .bullet-item p { font-size: 0.9rem; color: #555; margin-bottom: 0; line-height: 1.7; }
+
+        .poster-divider {
+            margin: 20px 0 55px;
+            border-radius: 6px;
+            overflow: hidden;
+            border: 1px solid #e5e5e5;
+            box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+            background: #1a1a1a;
+        }
+
+        .poster-divider img {
+            width: 100%;
+            height: auto;
+            display: block;
+            cursor: zoom-in;
+        }
+
+        .craft-story {
+            margin-bottom: 45px;
+        }
+
+        .craft-story h2 {
+            font-size: 1.65rem;
+            font-weight: 300;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 22px;
+            color: #1a1a1a;
+        }
+
+        .craft-grid {
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: 32px;
+            align-items: start;
+        }
+
+        .craft-text p {
+            font-size: 0.98rem;
+            font-weight: 300;
+            color: #3a3a3a;
+            line-height: 1.8;
+            margin-bottom: 16px;
+        }
+
+        .craft-highlight-card {
+            background: #f5f3ef;
+            border: 1px solid #e6e1d8;
+            border-left: 3px solid #1a1a1a;
+            border-radius: 4px;
+            padding: 24px;
+        }
+
+        .craft-highlight-card h3 {
+            font-size: 1rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+            color: #1a1a1a;
+        }
+
+        .craft-highlight-card p {
+            font-size: 0.92rem;
+            color: #4a4a4a;
+            margin-bottom: 12px;
+            line-height: 1.75;
+        }
+
+        .craft-highlight-card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .gallery-block {
+            margin: 45px 0 55px;
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .gallery-row-4 {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+        }
+
+        .gallery-row-4 .gallery-card img {
+            height: 205px;
+        }
+
+        .gallery-row-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+        }
+
+        .gallery-row-3 .gallery-card img {
+            height: 220px;
+        }
+
+        .boat-showcase {
+            display: grid;
+            grid-template-columns: 1.25fr 1fr;
+            gap: 18px;
+            align-items: stretch;
+        }
+
+        .boat-featured {
+            border-radius: 6px;
+            overflow: hidden;
+            box-shadow: 0 10px 26px rgba(0, 0, 0, 0.08);
+            background: #1a1a1a;
+            min-height: 410px;
+        }
+
+        .boat-featured img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            cursor: zoom-in;
+            transition: transform 0.35s ease;
+        }
+
+        .boat-featured:hover img {
+            transform: scale(1.02);
+        }
+
+        .boat-side-stack {
+            display: grid;
+            grid-template-rows: repeat(2, 1fr);
+            gap: 18px;
+        }
+
+        .boat-side-stack .gallery-card img {
+            height: 196px;
+        }
+
+        .gallery-card {
+            border-radius: 5px;
+            overflow: hidden;
+            background: #16181b;
+            border: 1px solid #e6e6e6;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+        }
+
+        .gallery-card img {
+            width: 100%;
+            object-fit: cover;
+            display: block;
+            cursor: zoom-in;
+            transition: transform 0.35s ease;
+        }
+
+        .gallery-card:hover img {
+            transform: scale(1.03);
+        }
 
         .btn-back {
-    display: inline-block; padding: 12px 25px; background: #1a1a1a; color: #fff;
-    text-decoration: none; font-size: 0.85rem; letter-spacing: 1px; text-transform: uppercase;
-    transition: background 0.3s;
-}
-.btn-back:hover { background-color: #333; }
+            display: inline-block; padding: 12px 25px; background: #1a1a1a; color: #fff;
+            text-decoration: none; font-size: 0.85rem; letter-spacing: 1px; text-transform: uppercase;
+            transition: background 0.3s;
+        }
+        .btn-back:hover { background-color: #333; }
 
-footer { padding: 40px 8%; text-align: center; font-size: 0.8rem; color: #888; border-top: 1px solid #eee; background-color: #fff; }
+        footer { padding: 40px 8%; text-align: center; font-size: 0.8rem; color: #888; border-top: 1px solid #eee; background-color: #fff; }
+
+        .lightbox {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(15, 15, 15, 0.92);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+            cursor: zoom-out;
+        }
+        .lightbox.active { display: flex; }
+        .lightbox img {
+            max-width: 92vw;
+            max-height: 90vh;
+            border-radius: 4px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        @media (max-width: 900px) {
+            .craft-grid,
+            .boat-showcase,
+            .gallery-row-3 {
+                grid-template-columns: 1fr;
+            }
+            .boat-featured {
+                min-height: 280px;
+            }
+            .boat-side-stack {
+                grid-template-rows: auto;
+            }
+            .boat-side-stack .gallery-card img {
+                height: 215px;
+            }
+            .gallery-row-4 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 560px) {
+            .gallery-row-4 {
+                grid-template-columns: 1fr;
+            }
+        }
     </style>
 </head>
 <body>
@@ -61,11 +289,21 @@ footer { padding: 40px 8%; text-align: center; font-size: 0.8rem; color: #888; b
         </nav>
     </header>
 
+    <div class="video-banner-wrap">
+        <div class="video-banner">
+            <div class="video-frame">
+                <video autoplay muted loop playsinline controls preload="auto">
+                    <source src="Logo MP4.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+    </div>
+
     <section class="content-section">
         <div class="investor-container">
             <h1>За Инвеститора</h1>
             <p>В <strong>Архитектурно бюро Митеви</strong> вярваме, че успешната архитектура започва още преди първия чертеж. Ние действаме като <strong>професионален мост между клиентите (собственици на терени) и инвеститорите</strong>, превръщайки суровата земя в добре структурирана и атрактивна инвестиционна възможност.</p>
-            
+
             <div class="investor-bullets">
                 <div class="bullet-item">
                     <h4>ПУП & Идейни концепции</h4>
@@ -81,6 +319,106 @@ footer { padding: 40px 8%; text-align: center; font-size: 0.8rem; color: #888; b
                 </div>
             </div>
 
+            <div class="poster-divider">
+                <img src="poster3 144см х33см.jpeg" alt="">
+            </div>
+
+            <div class="craft-story">
+                <h2>Традиция, занаят и материална реализация</h2>
+                <div class="craft-grid">
+                    <div class="craft-text">
+                        <p>В нашия семеен бизнес с проектиране имаме и занаятчийска потомствена традиция и като странична форма на изкуство сме усвоили работата с много видове материали.</p>
+                        <p>През годините сме използвали знанията си за производство на интериорни и екстериорни архитектурни детайли, осветителни тела и други.</p>
+                        <p>Изпробвали сме възможностите на нашите производствени мощности с производство на по-нехарактерни неща като лодки и оборудване.</p>
+                        <p>Можем да предложим решения за общите части и фасади на нашите сгради както в концептуална фаза, така и в изработка.</p>
+                        <p>За нас чертането на лист или екран винаги е било свързано с това как даден материал ще се държи на ръка, на слънце, на влага и във времето.</p>
+                        <p>Познаването на реалната изработка ни помага още в идейния проект да залагаме детайли, които са изпълними, устойчиви и естетически завършени.</p>
+                        <p>Съчетаваме метал, дърво, светлина, композитни и фасадни елементи, за да превърнем общите пространства и фасадите в отличителен почерк на сградата.</p>
+                        <p>Така инвеститорът получава не само проектна документация, но и сигурност, че замислената форма може да бъде овладяна и реализирана до крайния детайл.</p>
+                    </div>
+
+                    <div class="craft-highlight-card">
+                        <h3>От идея до готов детайл</h3>
+                        <p>Практическият опит в работилницата ни дава предимство при детайлиране на входни зони, фоайета, стълбищни клетки, фасадни акценти и нестандартни елементи.</p>
+                        <p>Всяко осветително тяло, декоративен елемент или специализирано изделие преминава през проверка на пропорции, светлосенки и монтаж.</p>
+                        <p>Когато проектът срещне реалния занаят, сградата придобива характер, който не може да се постигне само с готови каталожни решения.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-block">
+                <!-- 1. Осветителни тела (таванни и декоративни) -->
+                <div class="gallery-row-4">
+                    <div class="gallery-card">
+                        <img src="20261203_124521.jpg" alt="">
+                    </div>
+                    <div class="gallery-card">
+                        <img src="20261203_124452.jpg" alt="">
+                    </div>
+                    <div class="gallery-card">
+                        <img src="20261203_124541.jpg" alt="">
+                    </div>
+                    <div class="gallery-card">
+                        <img src="20261203_124742.jpg" alt="">
+                    </div>
+                </div>
+
+                <!-- 2. Светлинни детайли и интериорни акценти -->
+                <div class="gallery-row-3">
+                    <div class="gallery-card">
+                        <img src="20261203_124702.jpg" alt="">
+                    </div>
+                    <div class="gallery-card">
+                        <img src="20261204_091807.jpg" alt="">
+                    </div>
+                    <div class="gallery-card">
+                        <img src="20261204_092157.jpg" alt="">
+                    </div>
+                </div>
+
+                <div class="gallery-row-4">
+                    <div class="gallery-card">
+                        <img src="20261206_122009.jpg" alt="">
+                    </div>
+                    <div class="gallery-card">
+                        <img src="20261206_122043.jpg" alt="">
+                    </div>
+                    <div class="gallery-card">
+                        <img src="20261206_122121.jpg" alt="">
+                    </div>
+                    <div class="gallery-card">
+                        <img src="20261214_212815.jpg" alt="">
+                    </div>
+                </div>
+
+                <div class="gallery-row-3">
+                    <div class="gallery-card">
+                        <img src="20261214_212838.jpg" alt="">
+                    </div>
+                    <div class="gallery-card">
+                        <img src="20230805_204254.jpg" alt="">
+                    </div>
+                    <div class="gallery-card">
+                        <img src="20230813_204920.jpg" alt="">
+                    </div>
+                </div>
+
+                <!-- 3. Лодки и нестандартно производство -->
+                <div class="boat-showcase">
+                    <div class="boat-featured">
+                        <img src="20230621_192348.jpg" alt="">
+                    </div>
+                    <div class="boat-side-stack">
+                        <div class="gallery-card">
+                            <img src="20230719_121249.jpg" alt="">
+                        </div>
+                        <div class="gallery-card">
+                            <img src="20230816_200036.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
             <a href="index.html#categories" class="btn-back">&larr; Обратно към направленията</a>
         </div>
     </section>
@@ -88,6 +426,26 @@ footer { padding: 40px 8%; text-align: center; font-size: 0.8rem; color: #888; b
     <footer>
         <p>&copy; Архитектурно бюро Митеви. Всички права запазени.</p>
     </footer>
+
+    <div class="lightbox" id="lightbox">
+        <img src="" alt="" id="lightboxImg">
+    </div>
+
+    <script>
+        const lightbox = document.getElementById("lightbox");
+        const lightboxImg = document.getElementById("lightboxImg");
+
+        document.querySelectorAll(".poster-divider img, .gallery-block img").forEach((img) => {
+            img.addEventListener("click", () => {
+                lightboxImg.src = img.src;
+                lightbox.classList.add("active");
+            });
+        });
+
+        lightbox.addEventListener("click", () => {
+            lightbox.classList.remove("active");
+        });
+    </script>
 
 </body>
 </html>
